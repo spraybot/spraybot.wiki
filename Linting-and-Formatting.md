@@ -11,7 +11,7 @@ set(ament_cmake_copyright_FOUND TRUE)
 2. [ament_cpplint](https://github.com/ament/ament_lint/blob/master/ament_cpplint/doc/index.rst)
 This is disabled for the following reasons:
    * No copright notices
-   * We use `#pragma once` header guard instead of `#if def`, as its more concise
+   * We use `#pragma once` instead of the include guards. More [info](https://en.wikipedia.org/wiki/Pragma_once)
    * The include order specificed by `cpplint` has some bugs (https://github.com/ament/ament_lint/issues/309). Once resolve this can be enabled.
 The following code snippet is used in CMake to disable:
 
