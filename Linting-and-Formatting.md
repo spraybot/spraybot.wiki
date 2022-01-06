@@ -24,7 +24,7 @@ ament_cpplint(FILTERS "-legal/copyright" "-build/header_guard" "-build/include_o
 
 ## Formatting
 For formatting C++ files we use [ament_uncrustify](https://github.com/ament/ament_lint/blob/master/ament_uncrustify/doc/index.rst)
-Commands:
+Commands:   
 
 ```bash
 # To reformat the files
@@ -33,7 +33,7 @@ ament_uncrustify --reformat [<path> ...]
 ament_uncrustify [<path> ...]
 ```
 
-For formatting Python files we use [black](https://github.com/psf/black)
+For formatting Python files we use [black](https://github.com/psf/black)   
 Commands:
 
 ```bash
