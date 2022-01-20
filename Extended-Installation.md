@@ -1,3 +1,20 @@
+## Dotfiles
+To ensure everyone has the same setup we will be using dotfiles, which will be manged using [yadm](https://yadm.io/).
+Run the following commands to setup:
+
+```bash
+sudo apt install yadm
+yadm clone git@github.com:spraybot/dotfiles.git
+yadm bootstrap
+sudo reboot now
+```
+
+Whenever there is an update in the configuration, just run the following command to get the update:
+```bash
+yadm update
+```
+
+
 ## Mapviz
 1. Install Docker
 
