@@ -1,3 +1,8 @@
+Before making a PR, verify that all CI tests are passing locally for your package by
+```
+colcon test --packages-select [package_name] --event-handlers console_direct+; colcon test-result --verbose
+```
+
 Currently all the linters in [ament_lint_common](https://github.com/ament/ament_lint/blob/master/ament_lint_common/doc/index.rst) are run as tests.
 There are some exceptions that are disabled for our use case. They are:
 1. [ament_cmake_copyright](https://github.com/ament/ament_lint/blob/master/ament_cmake_copyright/doc/index.rst)   
@@ -8,6 +13,10 @@ The following code snippet is used in CMake to disable:
 # Disable copyright and license checks
 set(ament_cmake_copyright_FOUND TRUE)
 ```
+
+In a similar way, for pure python packages remove
+```<test_depend>ament_copyright</test_depend>```
+from `package.xml` file and delete `test_copyright.py`
 2. [ament_cpplint](https://github.com/ament/ament_lint/blob/master/ament_cpplint/doc/index.rst)
 This is disabled for the following reasons:
    * No copright notices
