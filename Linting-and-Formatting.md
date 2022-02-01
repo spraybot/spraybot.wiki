@@ -17,6 +17,7 @@ set(ament_cmake_copyright_FOUND TRUE)
 In a similar way, for pure python packages remove
 ```<test_depend>ament_copyright</test_depend>```
 from `package.xml` file and delete `test_copyright.py`
+
 2. [ament_cpplint](https://github.com/ament/ament_lint/blob/master/ament_cpplint/doc/index.rst)
 This is disabled for the following reasons:
    * No copright notices
