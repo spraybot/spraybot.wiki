@@ -18,3 +18,8 @@ sudo dkms build -m rtl88x2bu -v ${VER}
 sudo dkms install -m rtl88x2bu -v ${VER}
 sudo modprobe 88x2bu
 ```
+
+## Robot Upstart
+```bash
+ros2 run robot_upstart install spraybot_bringup/launch/drivers.launch.py --user spraybot --setup /home/spraybot/spraybot_ws/install/setup.sh --rosdistro galactic --logdir /home/spraybot/logs --symlink --systemd-after multi-user.target --augment
+```
