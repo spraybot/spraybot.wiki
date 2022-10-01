@@ -1,6 +1,7 @@
 ## ROS
 Install the following dependencies:
 ```bash
+python3 -m pip install vcstool yamllint
 sudo pip3 install transforms3d
 ```
 
