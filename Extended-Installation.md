@@ -1,3 +1,9 @@
+## ROS
+Install the following dependencies:
+```bash
+sudo pip3 install transforms3d
+```
+
 ## Dotfiles
 To ensure everyone has the same setup we will be using dotfiles, which will be manged using [yadm](https://yadm.io/).
 Run the following commands to setup:
