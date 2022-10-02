@@ -1,7 +1,7 @@
 ## ROS
 Install the following dependencies:
 ```bash
-python3 -m pip install vcstool yamllint
+python3 -m pip install vcstool yamllint firebase-admin
 sudo pip3 install transforms3d
 ```
 
