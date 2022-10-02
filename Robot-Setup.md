@@ -21,5 +21,5 @@ sudo modprobe 88x2bu
 
 ## Robot Upstart
 ```bash
-ros2 run robot_upstart install spraybot_bringup/launch/drivers.launch.py --user spraybot --setup /home/spraybot/spraybot_ws/install/setup.sh --rosdistro galactic --logdir /home/spraybot/logs --symlink --systemd-after multi-user.target --augment
+ros2 run robot_upstart install spraybot_bringup/launch/drivers.launch.py --user spraybot --setup /home/spraybot/spraybot_ws/install/setup.sh --rosdistro humble --logdir /home/spraybot/logs --symlink --systemd-after multi-user.target --augment
 ```
