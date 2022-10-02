@@ -24,3 +24,13 @@ sudo modprobe 88x2bu
 ros2 run robot_upstart install spraybot_bringup/launch/drivers.launch.py --user spraybot --setup /home/spraybot/spraybot_ws/install/setup.sh --rosdistro humble --rmw rmw_cyclonedds_cpp --ros_domain_id 0 --logdir /home/spraybot/logs --symlink --provider systemd --systemd-after multi-user.target
 ```
 Add `--augment` if you want to just want to copy the user files.
+
+Following files are installed:
+```bash
+  /etc/ros/humble/spraybot.d/.installed_files
+  /etc/ros/humble/spraybot.d/drivers.launch.py
+  /etc/systemd/system/multi-user.target.wants/spraybot.service
+  /lib/systemd/system/spraybot.service
+  /usr/sbin/spraybot-start
+  /usr/sbin/spraybot-stop
+```
