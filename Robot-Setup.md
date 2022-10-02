@@ -37,18 +37,17 @@ Following files are installed:
 
 Add the environment file and dds config file environment variable so that`spraybot.service` looks like this:
 ```
-# THIS IS A GENERATED FILE, NOT RECOMMENDED TO EDIT.
-
 [Unit]
 Description="bringup spraybot"
 After=network-online.target
 
 [Service]
 Type=simple
-EnvironmentFile='/home/spraybot/.config/zsh/spraybot_env'
-Environment=CYCLONEDDS_URI='/home/spraybot/.config/dds/spraybot.xml'
+EnvironmentFile=/home/spraybot/.config/zsh/spraybot_env
+Environment=CYCLONEDDS_URI="/home/spraybot/.config/dds/spraybot.xml"
 ExecStart=/usr/sbin/spraybot-start
 
 [Install]
 WantedBy=multi-user.target
+
 ```
