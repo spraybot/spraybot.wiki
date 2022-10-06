@@ -19,6 +19,15 @@ sudo dkms install -m rtl88x2bu -v ${VER}
 sudo modprobe 88x2bu
 ```
 
+## USB-CAN Driver ([USB-CAN Analyzer](https://www.seeedstudio.com/USB-CAN-Analyzer-p-2888.html))
+
+Install the following dependencies:
+```bash
+sudo apt install pahole
+pip3 install python-can pyserial
+```
+Follow the [guide](https://www.makeriot2020.com/index.php/2022/06/23/fix-driver-issues-with-ch340g-on-ubuntu-22-04-lts-and-possibly-other-linux-distros/) to setup the USB-CAN drivers
+
 ## Robot Upstart
 ```bash
 ros2 run robot_upstart install spraybot_bringup/launch/drivers.launch.py --user spraybot --setup /home/spraybot/spraybot_ws/install/setup.sh --rosdistro humble --rmw rmw_cyclonedds_cpp --ros_domain_id 0 --logdir /home/spraybot/logs --symlink --provider systemd --systemd-after multi-user.target
